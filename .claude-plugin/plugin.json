@@ -11,5 +11,14 @@
   "homepage": "https://simplysim.co.uk",
   "repository": "https://github.com/h2oracle/simplysim-plugin",
   "license": "MIT",
-  "keywords": ["esim", "travel", "mobile data", "roaming", "international data", "shopping"]
+  "keywords": [
+    "esim",
+    "travel",
+    "mobile data",
+    "roaming",
+    "international data",
+    "shopping"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://simplysim.co.uk/support/privacy-policy"
 }
