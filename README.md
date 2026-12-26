@@ -1,6 +1,6 @@
 # SimplySIM Travel eSIMs
 
-Find and buy prepaid travel data eSIMs for 190+ countries from [SimplySIM](https://simplysim.co.uk), a UK travel eSIM provider (SIMPLYSIM SOLUTIONS LTD, Companies House 16302568). Claude can search destinations, compare plans, build a basket, apply a promo code and hand you a secure Stripe payment link. Your eSIM and installation instructions are emailed to you after payment.
+Find and buy prepaid travel data eSIMs for 190+ countries from [SimplySIM](https://simplysim.co.uk), a UK travel eSIM provider (SIMPLYSIM SOLUTIONS LTD, Companies House 16302568). Claude can search destinations, compare plans, build a basket, apply a promo code and hand you a secure Stripe payment link. Your eSIM and a setup guide are emailed to you after payment.
 
 ## What's included
 
@@ -20,18 +20,9 @@ Find and buy prepaid travel data eSIMs for 190+ countries from [SimplySIM](https
 | `get_checkout_link` | Save the trip details and create a Stripe payment link |
 | `get_order_status` | Check whether the order has been paid and delivered |
 
-## Install
+## How to use
 
-**Claude Code**
-
-```
-claude plugin marketplace add h2oracle/simplysim-plugin
-claude plugin install simplysim-esim@simplysim-marketplace
-```
-
-Then ask: "Find me a Spain eSIM for a week and give me a payment link."
-
-**Claude apps (chat and Cowork):** install from the plugin directory, then connect the SimplySIM connector from the plugin's Connectors tab.
+Ask Claude: "Find me a Spain eSIM for a week and give me a payment link."
 
 ## Data handling
 

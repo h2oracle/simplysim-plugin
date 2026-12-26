@@ -17,7 +17,7 @@ Use the `simplysim` MCP tools. Never guess plan ids, prices or answers; read the
    - Is the trip for **leisure or business**?
    - What **date** do they need the eSIM from?
    - Which **phone** will they use? Call `check_device` with their answer and confirm the matching model with them. Remind them the phone must be eSIM-capable and network-unlocked.
-6. **Payment link.** Call `get_checkout_link` with the answers and `device_compatible: true` once the user has confirmed. Give the user the `checkout_url`. They pay on Stripe in their own browser and enter their own email there; the eSIM and installation steps are emailed to them.
+6. **Payment link.** Call `get_checkout_link` with the answers and `device_compatible: true` once the user has confirmed. Give the user the `checkout_url`. They pay on Stripe in their own browser and enter their own email there; the eSIM and a setup guide are emailed to them.
 7. **Follow up.** If asked, call `get_order_status` with the same `basket_token`.
 
 ## Rules
