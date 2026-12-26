@@ -22,7 +22,18 @@ Find and buy prepaid travel data eSIMs for 190+ countries from [SimplySIM](https
 
 ## How to use
 
-Ask Claude: "Find me a Spain eSIM for a week and give me a payment link."
+Ask Claude, for example:
+
+- "Find me a Spain eSIM for a week and give me a payment link."
+- "Will my iPhone 15 work with an eSIM?"
+- "Compare 10GB plans for Japan."
+- "I'm visiting France, Italy and Spain. Do I need one eSIM or three?"
+
+The plan's days begin when the eSIM first connects at your destination, and you have 180 days from purchase to start using it.
+
+## Top up or extend an eSIM
+
+This plugin sells new eSIMs. To add data to an eSIM you already have, or 3 or 7 more days to an unlimited one, sign in to your SimplySIM account on the website or in the app.
 
 ## Data handling
 
